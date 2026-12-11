@@ -4,7 +4,7 @@
 
 Antes de entrar na base propriamente dita, o tema é adicionado aqui para avaliação e padronização.
 
-## Edição de cabeçalho
+## Edição de documentos
 
 Cabeçalhos são responsáveis por montar a estrutura dos documentos a serem impressos. Aqui também é onde temos a maior aplicação das macros. Pelo processo, podemos verificar o tipo de serviço sendo realizado para buscar o cabeçalho correto.
 
@@ -19,10 +19,5 @@ Cabeçalhos são responsáveis por montar a estrutura dos documentos a serem imp
 > [!NOTE]
 > Para visualizar as alterações, deve-se emitir novamente o documento em questão.
 
-## Erro ou Problema Comum
-
-- **Causa provável**: Descrição da causa.
-- **Solução**: Passos para resolver.
-
-> [!WARNING]
-> Regra crítica ou cuidado obrigatório antes de executar a ação.
+- Além do cabeçalho, temos também opções de alteração nas margens de impressão
+- Em algumas páginas, podemos trocar "editor" por "log" na url, o que nos ajuda a buscar os dados de cabeçalho e de margem de impressão para edição do modelo correto
