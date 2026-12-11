@@ -1,4 +1,4 @@
-# FoxInlineDocs — Base de Conhecimento
+# FoxInline Playbook — Base de Conhecimento
 
 Base de conhecimento pessoal com procedimentos, regras operacionais, configurações e soluções de problemas do dia a dia no sistema **FoxInline / Notário**.
 
