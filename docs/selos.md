@@ -3,7 +3,8 @@
 # Selos e Selagem
 
 > [!WARNING]
-> Selos só podem ser cancelados ANTES do envio ao TJ, ou seja, com status `Aguardando envio`. 
+> Selos só podem ser cancelados ANTES do envio ao TJ, ou seja, com status `Aguardando envio`.
+> Outro ponto a ser verificado é a data, pois pode acontecer de já ter havido prestação de contas. Neste caso, pode ser feito o cancelamento, mas com alerta explícito ao cliente.
 
 Procedimentos para cancelamento, retificação, conferência e atualização de selos.
 
