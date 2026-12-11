@@ -8,6 +8,8 @@ Antes de entrar na base propriamente dita, o tema é adicionado aqui para avalia
 
 Cabeçalhos são responsáveis por montar a estrutura dos documentos a serem impressos. Aqui também é onde temos a maior aplicação das macros. Pelo processo, podemos verificar o tipo de serviço sendo realizado para buscar o cabeçalho correto.
 
+[Aqui teremos uma imagem mostrando a localização de cada campo]
+
 1. Elementos presentes na página.
 2. Textos presentes no elemento, podendo ser macros, além de configurações das páginas onde deve aparecer.
 3. Posição na página.
