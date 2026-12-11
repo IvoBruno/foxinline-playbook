@@ -2,6 +2,9 @@
 
 # Selos e Selagem
 
+> [!WARNING]
+> Selos só podem ser cancelados ANTES do envio ao TJ, ou seja, com status `Aguardando envio`. 
+
 Procedimentos para cancelamento, retificação, conferência e atualização de selos.
 
 > [!TIP]
